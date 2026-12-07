@@ -4,9 +4,9 @@
    Items marked "needs-review" were added automatically. Read the source,
    rewrite the summary in plain English, add whatItMeans / action / affects,
    then change status to "confirmed".
-   Last automated run: 2026-12-06 */
+   Last automated run: 2026-12-07 */
 window.LSEO_UPDATES = {
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-07",
   "sources": [
     {
       "name": "Google Business Profile Help",
@@ -55,6 +55,19 @@ window.LSEO_UPDATES = {
     }
   ],
   "items": [
+    {
+      "id": "2026-12-07-google-updates-crawling-errors-sitemaps-multi-regional-lingu",
+      "date": "2026-12-07",
+      "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-updates-seo-docs-42696.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
     {
       "id": "2026-12-04-google-merchant-center-can-generate-your-shipping-policy-usi",
       "date": "2026-12-04",
