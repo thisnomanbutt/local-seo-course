@@ -4,9 +4,9 @@
    Items marked "needs-review" were added automatically. Read the source,
    rewrite the summary in plain English, add whatItMeans / action / affects,
    then change status to "confirmed".
-   Last automated run: 2026-12-07 */
+   Last automated run: 2026-12-08 */
 window.LSEO_UPDATES = {
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-08",
   "sources": [
     {
       "name": "Google Business Profile Help",
@@ -55,6 +55,32 @@ window.LSEO_UPDATES = {
     }
   ],
   "items": [
+    {
+      "id": "2026-12-08-google-news-gai-features-story-previews-audio-briefings-mult",
+      "date": "2026-12-08",
+      "title": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-news-gai-features-42691.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
+    {
+      "id": "2026-12-07-unified-pricing-view-in-google-merchant-center",
+      "date": "2026-12-07",
+      "title": "Unified Pricing View In Google Merchant Center",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
     {
       "id": "2026-12-07-google-updates-crawling-errors-sitemaps-multi-regional-lingu",
       "date": "2026-12-07",
