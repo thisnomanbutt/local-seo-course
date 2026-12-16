@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-15",
+  "lastChecked": "2026-12-16",
   "sources": [
     {
       "name": "Google Business Profile Help",
@@ -48,6 +48,19 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-15-google-updates-connect-merchant-center-documentation",
+      "date": "2026-12-15",
+      "title": "Google Updates Connect Merchant Center Documentation",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-updates-connect-merchant-center-42758.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
     {
       "id": "2026-12-15-google-merchant-center-to-turn-on-automatic-image-improvemen",
       "date": "2026-12-15",
