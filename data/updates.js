@@ -4,9 +4,9 @@
    Items marked "needs-review" were added automatically. Read the source,
    rewrite the summary in plain English, add whatItMeans / action / affects,
    then change status to "confirmed".
-   Last automated run: 2026-12-16 */
+   Last automated run: 2026-12-17 */
 window.LSEO_UPDATES = {
-  "lastChecked": "2026-12-16",
+  "lastChecked": "2026-12-17",
   "sources": [
     {
       "name": "Google Business Profile Help",
@@ -55,6 +55,45 @@ window.LSEO_UPDATES = {
     }
   ],
   "items": [
+    {
+      "id": "2026-12-17-google-merchant-center-shipping-advanced-cost-table-increase",
+      "date": "2026-12-17",
+      "title": "Google Merchant Center Shipping Advanced Cost Table Increased",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
+    {
+      "id": "2026-12-17-new-verified-listings-may-take-30-days-to-show-consistently-",
+      "date": "2026-12-17",
+      "title": "New Verified Listings May Take 30 Days To Show Consistently In Google Search",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
+    {
+      "id": "2026-12-17-google-may-not-immediately-delete-your-business-listing-afte",
+      "date": "2026-12-17",
+      "title": "Google May Not Immediately Delete Your Business Listing After You Remove It",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-business-profile-removal-42778.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
     {
       "id": "2026-12-16-google-merchant-center-ai-generated-short-titles-feature",
       "date": "2026-12-16",
