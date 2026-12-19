@@ -4,9 +4,9 @@
    Items marked "needs-review" were added automatically. Read the source,
    rewrite the summary in plain English, add whatItMeans / action / affects,
    then change status to "confirmed".
-   Last automated run: 2026-12-18 */
+   Last automated run: 2026-12-19 */
 window.LSEO_UPDATES = {
-  "lastChecked": "2026-12-18",
+  "lastChecked": "2026-12-19",
   "sources": [
     {
       "name": "Google Business Profile Help",
@@ -55,6 +55,32 @@ window.LSEO_UPDATES = {
     }
   ],
   "items": [
+    {
+      "id": "2026-12-18-google-ads-updates-location-groups-gbp-link-filtering-doc",
+      "date": "2026-12-18",
+      "title": "Google Ads Updates Location Groups & GBP Link Filtering Doc",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
+    {
+      "id": "2026-12-18-google-business-profiles-reviews-api-v1-alpha",
+      "date": "2026-12-18",
+      "title": "Google Business Profiles Reviews API v1 Alpha",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
     {
       "id": "2026-12-18-google-business-profiles-logos-near-order-online-links",
       "date": "2026-12-18",
