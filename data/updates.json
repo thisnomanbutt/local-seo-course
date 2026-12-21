@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20",
+  "lastChecked": "2026-12-21",
   "sources": [
     {
       "name": "Google Business Profile Help",
@@ -48,6 +48,19 @@
     }
   ],
   "items": [
+    {
+      "id": "2026-12-21-google-business-profiles-age-restricted-businesses-require-s",
+      "date": "2026-12-21",
+      "title": "Google Business Profiles: Age-Restricted Businesses Require Storefronts",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
     {
       "id": "2026-12-18-google-ads-updates-location-groups-gbp-link-filtering-doc",
       "date": "2026-12-18",
