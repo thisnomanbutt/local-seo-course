@@ -4,9 +4,9 @@
    Items marked "needs-review" were added automatically. Read the source,
    rewrite the summary in plain English, add whatItMeans / action / affects,
    then change status to "confirmed".
-   Last automated run: 2026-12-23 */
+   Last automated run: 2026-12-24 */
 window.LSEO_UPDATES = {
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2026-12-24",
   "sources": [
     {
       "name": "Google Business Profile Help",
@@ -55,6 +55,32 @@ window.LSEO_UPDATES = {
     }
   ],
   "items": [
+    {
+      "id": "2026-12-24-google-business-profile-adds-faster-phone-email-verification",
+      "date": "2026-12-24",
+      "title": "Google Business Profile Adds Faster Phone & Email Verification",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
+    {
+      "id": "2026-12-24-google-merchant-center-image-size-update-automatic-image-upd",
+      "date": "2026-12-24",
+      "title": "Google Merchant Center Image Size Update & Automatic Image Update Guide",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
     {
       "id": "2026-12-21-google-business-profiles-age-restricted-businesses-require-s",
       "date": "2026-12-21",
