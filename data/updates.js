@@ -4,9 +4,9 @@
    Items marked "needs-review" were added automatically. Read the source,
    rewrite the summary in plain English, add whatItMeans / action / affects,
    then change status to "confirmed".
-   Last automated run: 2026-12-28 */
+   Last automated run: 2026-12-29 */
 window.LSEO_UPDATES = {
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-29",
   "sources": [
     {
       "name": "Google Business Profile Help",
@@ -55,6 +55,19 @@ window.LSEO_UPDATES = {
     }
   ],
   "items": [
+    {
+      "id": "2026-12-29-google-ai-mode-tests-location-tags-on-product-images",
+      "date": "2026-12-29",
+      "title": "Google AI Mode Tests Location Tags On Product Images",
+      "source": "Search Engine Roundtable",
+      "url": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
+      "type": "note",
+      "status": "needs-review",
+      "summary": "Picked up automatically from Search Engine Roundtable. Read the source, then rewrite this summary in plain English and remove the unverified flag.",
+      "whatItMeans": "",
+      "action": "",
+      "affects": []
+    },
     {
       "id": "2026-12-27-reports-of-spike-in-google-business-profile-suspensions-over",
       "date": "2026-12-27",
